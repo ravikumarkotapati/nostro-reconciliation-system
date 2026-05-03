@@ -1,0 +1,7 @@
+{
+  "account": "123456",
+  "statementRef": "MT940-001",
+  "amount": 250.75,
+  "currency": "SGD",
+  "valueDate": "2026-05-03"
+}

@@ -1,0 +1,8 @@
+IF DB_ID('ReconDB') IS NULL
+BEGIN
+    CREATE DATABASE ReconDB;
+END
+GO
+
+USE ReconDB;
+GO

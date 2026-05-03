@@ -1,0 +1,1501 @@
+2026-05-03 13:58:01.871 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 13:58:01.868 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-03 13:58:01.868 +08:00 [INF] Reconciliation Worker started
+2026-05-03 13:58:01.926 +08:00 [INF] Hosting environment: Development
+2026-05-03 13:58:01.930 +08:00 [INF] Content root path: E:\ReconciliationSolution\src\Reconciliation.Worker
+2026-05-03 13:58:01.930 +08:00 [INF] MQ Consumer starting...
+2026-05-03 13:58:02.471 +08:00 [INF] Connected to IBM MQ. QueueManager=QM1
+2026-05-03 13:58:02.539 +08:00 [ERR] BackgroundService failed
+CompCode: 2, Reason: 2085
+2026-05-03 13:58:02.548 +08:00 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+CompCode: 2, Reason: 2085
+2026-05-03 13:58:02.555 +08:00 [INF] Application is shutting down...
+2026-05-03 13:58:02.560 +08:00 [INF] Graceful shutdown requested
+2026-05-03 14:01:54.339 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:01:54.337 +08:00 [INF] Reconciliation Worker started
+2026-05-03 14:01:54.337 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-03 14:01:54.400 +08:00 [INF] Hosting environment: Development
+2026-05-03 14:01:54.404 +08:00 [INF] Content root path: E:\ReconciliationSolution\src\Reconciliation.Worker
+2026-05-03 14:01:54.404 +08:00 [INF] MQ Consumer starting...
+2026-05-03 14:01:54.760 +08:00 [INF] Connected to IBM MQ. QueueManager=QM1
+2026-05-03 14:01:54.781 +08:00 [INF] Queues opened. Input=DEV.QUEUE.1, Backout=DEV.QUEUE.BO, DLQ=DEV.DEAD.LETTER.QUEUE
+2026-05-03 14:01:57.821 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:00.842 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:03.864 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:06.888 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:09.899 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:12.921 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:15.938 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:18.957 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:21.977 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:24.407 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:02:24.986 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:28.003 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:31.026 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:34.043 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:37.062 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:40.071 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:43.089 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:46.110 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:49.131 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:52.154 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:54.422 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:02:55.169 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:02:58.180 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:01.201 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:02.136 +08:00 [INF] MQ message received. BackoutCount=0, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"}
+2026-05-03 14:03:02.393 +08:00 [INF] Processing reconciliation message
+2026-05-03 14:03:02.757 +08:00 [INF] Message processing completed. Status=PROCESSED, LatencyMs=364
+2026-05-03 14:03:02.768 +08:00 [INF] MQ message committed. Status=PROCESSED
+2026-05-03 14:03:05.789 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:08.805 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:11.820 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:14.830 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:17.848 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:20.859 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:23.870 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:24.433 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:03:26.885 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:29.906 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:32.922 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:35.935 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:38.945 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:41.953 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:44.968 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:47.988 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:51.004 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:54.025 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:03:54.455 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:03:57.034 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:00.043 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:03.053 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:06.068 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:09.077 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:12.090 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:15.115 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:18.138 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:21.150 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:24.164 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:24.467 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:04:27.191 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:30.203 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:33.213 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:36.225 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:39.234 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:42.249 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:45.268 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:48.285 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:51.299 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:54.331 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:04:54.483 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:04:57.347 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:00.358 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:03.369 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:06.377 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:09.392 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:12.405 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:15.421 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:18.434 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:21.447 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:24.468 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:24.494 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:05:27.479 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:30.487 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:33.497 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:36.513 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:39.521 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:42.541 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:45.547 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:48.566 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:51.589 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:54.507 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:05:54.603 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:05:57.615 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:00.635 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:03.649 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:06.666 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:09.686 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:12.703 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:15.725 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:18.749 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:21.766 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:24.518 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:06:24.783 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:27.801 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:30.809 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:33.818 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:36.834 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:39.844 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:42.865 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:45.878 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:48.895 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:51.912 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:54.533 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:06:54.923 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:06:57.932 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:00.940 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:03.957 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:07.015 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:10.066 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:13.079 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:16.093 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:19.110 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:22.124 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:24.549 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:07:25.141 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:28.154 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:31.174 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:34.184 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:37.196 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:40.207 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:43.229 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:46.252 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:49.278 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:52.291 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:54.565 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:07:55.307 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:07:58.325 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:01.332 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:04.353 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:07.361 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:10.377 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:13.391 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:16.405 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:19.427 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:22.445 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:24.577 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:08:25.453 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:28.462 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:31.484 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:34.496 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:37.511 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:40.527 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:43.547 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:46.555 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:49.567 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:52.587 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:54.589 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:08:55.600 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:08:58.620 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:01.643 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:04.666 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:07.687 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:10.708 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:13.723 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:16.730 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:19.747 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:22.768 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:24.599 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:09:25.777 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:28.796 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:31.810 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:34.829 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:37.851 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:40.860 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:43.882 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:46.892 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:49.912 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:52.928 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:54.614 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:09:55.937 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:09:58.957 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:01.977 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:04.997 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:08.016 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:11.023 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:14.033 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:17.047 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:20.070 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:23.087 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:24.626 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:10:26.102 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:29.114 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:32.131 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:35.146 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:38.167 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:41.186 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:44.201 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:47.222 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:50.232 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:53.242 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:54.633 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=364
+2026-05-03 14:10:56.261 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:10:59.289 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:11:02.308 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:11:05.323 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:11:08.332 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:11:11.347 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:11:14.371 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:11:14.953 +08:00 [INF] Application is shutting down...
+2026-05-03 14:11:14.960 +08:00 [INF] Graceful shutdown requested
+2026-05-03 14:11:17.381 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:31.822 +08:00 [INF] Reconciliation Worker started
+2026-05-03 14:27:31.822 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-03 14:27:31.826 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:27:31.987 +08:00 [INF] Hosting environment: Development
+2026-05-03 14:27:31.991 +08:00 [INF] Content root path: E:\ReconciliationSolution\src\Reconciliation.Worker
+2026-05-03 14:27:31.994 +08:00 [INF] MQ Consumer starting...
+2026-05-03 14:27:32.384 +08:00 [INF] Connected to IBM MQ. QueueManager=QM1
+2026-05-03 14:27:32.406 +08:00 [INF] Queues opened. Input=DEV.QUEUE.1, Backout=DEV.QUEUE.BO, DLQ=DEV.DEAD.LETTER.QUEUE
+2026-05-03 14:27:35.450 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:38.474 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:41.484 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:44.504 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:47.520 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:50.534 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:53.548 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:56.567 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:27:59.579 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:02.000 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:28:02.594 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:05.607 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:08.614 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:11.633 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:14.649 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:17.659 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:20.676 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:23.690 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:26.703 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:29.725 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:32.006 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:28:32.747 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:35.768 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:37.914 +08:00 [INF] MQ message received. BackoutCount=0, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"}
+2026-05-03 14:28:38.057 +08:00 [INF] Processing reconciliation message
+2026-05-03 14:28:38.495 +08:00 [INF] Message processing completed. Status=PROCESSED, LatencyMs=437
+2026-05-03 14:28:38.504 +08:00 [INF] MQ message committed. Status=PROCESSED
+2026-05-03 14:28:41.515 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:44.536 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:47.551 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:50.571 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:53.592 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:56.602 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:28:59.623 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:02.025 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:29:02.632 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:05.656 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:08.679 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:11.696 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:14.717 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:17.735 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:20.764 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:23.772 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:26.795 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:29.805 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:32.037 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:29:32.814 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:35.828 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:38.837 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:41.855 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:44.879 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:47.894 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:50.913 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:53.929 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:56.950 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:29:59.968 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:02.047 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:30:02.981 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:05.993 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:09.009 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:12.028 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:15.041 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:18.051 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:21.063 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:24.076 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:27.095 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:30.115 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:32.058 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:30:33.133 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:36.144 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:39.160 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:42.174 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:45.190 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:48.211 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:51.233 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:54.246 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:30:57.260 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:00.274 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:02.075 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:31:03.297 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:06.317 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:09.326 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:12.345 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:15.357 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:18.376 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:21.389 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:24.415 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:27.426 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:30.434 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:32.087 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:31:33.451 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:36.464 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:39.484 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:42.491 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:45.511 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:48.522 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:51.533 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:54.551 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:31:57.569 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:00.590 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:02.100 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:32:03.609 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:06.619 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:09.628 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:12.642 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:15.650 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:18.658 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:21.678 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:24.692 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:27.709 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:30.727 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:32.115 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:32:33.742 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:36.759 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:39.780 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:42.793 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:45.814 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:48.824 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:51.836 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:54.849 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:32:57.858 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:00.866 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:02.133 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:33:03.879 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:06.894 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:09.905 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:12.916 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:15.939 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:18.948 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:21.962 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:24.981 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:28.004 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:31.022 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:32.143 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:33:34.040 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:37.060 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:40.083 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:43.107 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:46.120 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:49.127 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:52.133 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:55.147 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:33:58.169 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:01.186 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:02.160 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:34:04.206 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:07.219 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:10.240 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:13.248 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:16.258 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:19.278 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:22.298 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:25.313 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:28.330 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:31.347 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:32.181 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:34:34.362 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:37.380 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:40.395 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:43.415 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:46.427 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:49.446 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:52.469 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:55.485 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:34:58.498 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:01.508 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:02.201 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:35:04.527 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:07.543 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:10.555 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:13.572 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:16.587 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:19.595 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:22.601 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:25.610 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:28.625 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:31.641 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:32.211 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:35:34.663 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:37.675 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:40.686 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:43.700 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:46.718 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:49.737 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:52.744 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:55.763 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:35:58.780 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:36:01.791 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:36:02.224 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437
+2026-05-03 14:36:04.799 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:36:07.884 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:36:10.903 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:36:13.910 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:36:13.963 +08:00 [INF] Application is shutting down...
+2026-05-03 14:36:13.970 +08:00 [INF] Graceful shutdown requested
+2026-05-03 14:36:16.932 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:14.070 +08:00 [INF] Reconciliation Worker started
+2026-05-03 14:39:14.070 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-03 14:39:14.072 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:39:14.135 +08:00 [INF] Hosting environment: Development
+2026-05-03 14:39:14.139 +08:00 [INF] Content root path: E:\ReconciliationSolution\src\Reconciliation.Worker
+2026-05-03 14:39:14.140 +08:00 [INF] MQ Consumer starting...
+2026-05-03 14:39:14.512 +08:00 [INF] Connected to IBM MQ. QueueManager=QM1
+2026-05-03 14:39:14.530 +08:00 [INF] Queues opened. Input=DEV.QUEUE.1, Backout=DEV.QUEUE.BO, DLQ=DEV.DEAD.LETTER.QUEUE
+2026-05-03 14:39:17.570 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:20.587 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:23.605 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:24.327 +08:00 [INF] MQ message received. BackoutCount=0, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"}
+2026-05-03 14:39:24.353 +08:00 [INF] Processing reconciliation message
+2026-05-03 14:39:39.502 +08:00 [ERR] Transaction failed. MessageId=QU1RIFFNMSAgICAgICAgILa/9mkBRABA
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlConnectionInternal connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, DbConnectionPoolGroupProviderInfo providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback, SspiContextProvider sspiContextProvider)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreatePooledConnection(DbConnection owningConnection, IDbConnectionPool pool, DbConnectionPoolKey poolKey, DbConnectionOptions options, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 31
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 77
+   at Polly.Retry.AsyncRetryEngine.ImplementationAsync[TResult](Func`3 action, Context context, ExceptionPredicates shouldRetryExceptionPredicates, ResultPredicates`1 shouldRetryResultPredicates, Func`5 onRetryAsync, CancellationToken cancellationToken, Int32 permittedRetryCount, IEnumerable`1 sleepDurationsEnumerable, Func`4 sleepDurationProvider, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.<>c__DisplayClass8_0`1.<<ImplementationAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Polly.CircuitBreaker.AsyncCircuitBreakerEngine.ImplementationAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, ExceptionPredicates shouldHandleExceptionPredicates, ResultPredicates`1 shouldHandleResultPredicates, ICircuitController`1 breakerController, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 47
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+2026-05-03 14:39:39.846 +08:00 [ERR] Unexpected processing failure. MQ unit of work will be backed out.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 86
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 114
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 82
+   at Reconciliation.Messaging.MqConsumer.StartAsync(CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Messaging\MqConsumer.cs:line 155
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+2026-05-03 14:39:39.880 +08:00 [INF] MQ message received. BackoutCount=1, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"}
+2026-05-03 14:39:39.886 +08:00 [INF] Processing reconciliation message
+2026-05-03 14:39:39.889 +08:00 [ERR] Transaction failed. MessageId=QU1RIFFNMSAgICAgICAgILa/9mkBRABA
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 31
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 77
+   at Polly.Retry.AsyncRetryEngine.ImplementationAsync[TResult](Func`3 action, Context context, ExceptionPredicates shouldRetryExceptionPredicates, ResultPredicates`1 shouldRetryResultPredicates, Func`5 onRetryAsync, CancellationToken cancellationToken, Int32 permittedRetryCount, IEnumerable`1 sleepDurationsEnumerable, Func`4 sleepDurationProvider, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.<>c__DisplayClass8_0`1.<<ImplementationAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Polly.CircuitBreaker.AsyncCircuitBreakerEngine.ImplementationAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, ExceptionPredicates shouldHandleExceptionPredicates, ResultPredicates`1 shouldHandleResultPredicates, ICircuitController`1 breakerController, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 47
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+2026-05-03 14:39:39.898 +08:00 [ERR] Unexpected processing failure. MQ unit of work will be backed out.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 86
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 114
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 82
+   at Reconciliation.Messaging.MqConsumer.StartAsync(CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Messaging\MqConsumer.cs:line 155
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+2026-05-03 14:39:39.907 +08:00 [INF] MQ message received. BackoutCount=2, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"}
+2026-05-03 14:39:39.912 +08:00 [INF] Processing reconciliation message
+2026-05-03 14:39:39.916 +08:00 [ERR] Transaction failed. MessageId=QU1RIFFNMSAgICAgICAgILa/9mkBRABA
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 31
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 77
+   at Polly.Retry.AsyncRetryEngine.ImplementationAsync[TResult](Func`3 action, Context context, ExceptionPredicates shouldRetryExceptionPredicates, ResultPredicates`1 shouldRetryResultPredicates, Func`5 onRetryAsync, CancellationToken cancellationToken, Int32 permittedRetryCount, IEnumerable`1 sleepDurationsEnumerable, Func`4 sleepDurationProvider, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.<>c__DisplayClass8_0`1.<<ImplementationAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Polly.CircuitBreaker.AsyncCircuitBreakerEngine.ImplementationAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, ExceptionPredicates shouldHandleExceptionPredicates, ResultPredicates`1 shouldHandleResultPredicates, ICircuitController`1 breakerController, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 47
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+2026-05-03 14:39:39.924 +08:00 [ERR] Unexpected processing failure. MQ unit of work will be backed out.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 86
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 114
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 82
+   at Reconciliation.Messaging.MqConsumer.StartAsync(CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Messaging\MqConsumer.cs:line 155
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+2026-05-03 14:39:39.939 +08:00 [INF] MQ message received. BackoutCount=3, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"}
+2026-05-03 14:39:39.973 +08:00 [WRN] Poison message moved to backout queue. MessageId=QU1RIFFNMSAgICAgICAgILa/9mkBRABA
+2026-05-03 14:39:42.995 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:44.136 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:39:46.016 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:49.030 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:52.048 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:55.070 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:39:58.081 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:01.092 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:04.107 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:07.120 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:10.142 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:13.156 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:14.149 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:40:16.171 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:19.182 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:22.200 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:25.223 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:28.245 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:31.255 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:34.270 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:37.279 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:40.301 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:43.313 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:44.157 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:40:46.322 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:49.334 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:52.345 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:55.366 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:40:58.388 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:01.406 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:04.418 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:07.433 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:10.447 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:13.459 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:14.177 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:41:16.484 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:19.501 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:22.519 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:25.536 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:28.552 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:31.571 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:34.583 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:37.604 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:40.618 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:43.631 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:44.188 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:41:46.644 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:49.660 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:52.676 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:55.686 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:41:58.700 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:01.710 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:04.729 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:07.749 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:10.762 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:13.770 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:14.201 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:42:16.776 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:19.791 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:22.809 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:25.830 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:28.850 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:31.857 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:34.867 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:37.884 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:40.892 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:43.908 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 14:42:44.212 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 14:42:44.272 +08:00 [INF] Application is shutting down...
+2026-05-03 14:42:44.280 +08:00 [INF] Graceful shutdown requested
+2026-05-03 14:42:46.928 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:02.970 +08:00 [INF] Reconciliation Worker started
+2026-05-03 16:09:02.970 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-03 16:09:02.971 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:09:03.123 +08:00 [INF] Hosting environment: Development
+2026-05-03 16:09:03.128 +08:00 [INF] Content root path: E:\ReconciliationSolution\src\Reconciliation.Worker
+2026-05-03 16:09:03.506 +08:00 [INF] MQ Consumer starting...
+2026-05-03 16:09:03.998 +08:00 [INF] Connected to IBM MQ. QueueManager=QM1
+2026-05-03 16:09:04.023 +08:00 [INF] Queues opened. Input=DEV.QUEUE.1, Backout=DEV.QUEUE.BO, DLQ=DEV.DEAD.LETTER.QUEUE
+2026-05-03 16:09:07.075 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:10.090 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:13.110 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:16.134 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:19.144 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:22.163 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:25.175 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:28.197 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:31.210 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:33.141 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:09:34.232 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:37.243 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:40.259 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:43.272 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:46.283 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:49.298 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:52.315 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:55.332 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:09:58.342 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:01.364 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:03.151 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:10:04.382 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:07.402 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:10.424 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:13.444 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:16.463 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:19.487 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:22.495 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:25.508 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:28.523 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:31.535 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:33.172 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:10:34.546 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:37.564 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:40.572 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:43.592 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:46.607 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:49.624 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:52.640 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:55.651 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:10:58.663 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:01.684 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:03.187 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:11:04.693 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:07.703 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:10.722 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:13.741 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:16.749 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:19.769 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:22.786 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:25.811 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:28.830 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:31.853 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:33.196 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:11:34.875 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:37.896 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:40.904 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:43.923 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:46.942 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:49.963 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:52.977 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:55.987 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:11:59.019 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:02.033 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:03.205 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:12:05.052 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:08.079 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:11.130 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:14.147 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:17.165 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:20.175 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:23.188 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:26.200 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:29.221 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:32.239 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:33.225 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:12:35.260 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:38.292 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:41.302 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:44.320 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:47.336 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:50.348 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:53.365 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:56.379 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:12:59.393 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:02.411 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:03.246 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:13:05.432 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:08.445 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:11.458 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:14.477 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:17.490 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:20.507 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:23.520 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:26.541 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:29.562 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:32.577 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:33.259 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:13:35.594 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:38.618 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:41.639 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:44.646 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:47.659 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:50.680 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:53.692 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:56.714 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:13:59.726 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:02.738 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:03.278 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:14:05.757 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:08.772 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:11.783 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:14.802 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:17.814 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:20.831 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:23.848 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:26.868 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:29.884 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:32.903 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:33.296 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:14:35.917 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:38.930 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:41.950 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:44.971 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:47.988 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:51.003 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:54.016 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:14:57.026 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:00.037 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:03.056 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:03.317 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:15:06.065 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:09.075 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:12.096 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:15.107 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:18.126 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:21.145 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:24.154 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:27.161 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:30.179 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:33.197 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:33.327 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:15:36.233 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:39.248 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:42.258 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:45.278 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:48.293 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:51.301 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:54.323 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:15:57.358 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:00.377 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:03.336 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:16:03.399 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:06.416 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:09.429 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:12.441 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:15.454 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:18.468 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:21.495 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:24.520 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:27.534 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:30.551 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:33.358 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:16:33.575 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:36.586 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:39.600 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:42.636 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:45.655 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:48.673 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:51.685 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:54.704 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:16:57.721 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:00.735 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:03.374 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:17:03.747 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:06.763 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:09.775 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:12.785 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:15.793 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:18.805 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:21.822 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:24.845 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:27.857 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:30.870 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:33.379 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:17:33.878 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:36.891 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:39.909 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:42.917 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:45.937 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:48.957 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:51.973 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:54.980 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:17:57.998 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:01.018 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:03.391 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:18:04.026 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:07.034 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:10.043 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:13.057 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:16.068 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:19.086 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:22.096 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:25.113 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:28.136 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:31.151 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:33.410 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:18:34.167 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:37.174 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:40.194 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:43.217 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:46.240 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:49.260 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:52.272 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:55.286 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:18:58.304 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:01.317 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:03.427 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:19:04.328 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:07.357 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:10.366 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:13.384 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:16.396 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:19.411 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:22.433 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:25.449 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:28.463 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:31.473 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:33.445 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:19:34.492 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:37.503 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:40.513 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:43.520 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:46.535 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:49.557 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:52.572 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:55.590 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:19:58.615 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:01.657 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:03.461 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:20:04.683 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:07.700 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:10.711 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:13.720 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:16.737 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:19.753 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:22.770 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:25.790 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:28.801 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:31.822 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:33.482 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:20:34.831 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:37.848 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:40.870 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:43.886 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:46.908 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:49.918 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:52.928 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:55.946 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:20:58.967 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:01.977 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:03.499 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:21:04.998 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:08.006 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:11.019 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:14.031 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:17.043 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:20.063 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:23.079 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:26.095 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:29.103 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:32.114 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:33.506 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:21:35.121 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:38.139 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:41.146 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:44.172 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:47.193 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:50.204 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:53.215 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:56.238 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:21:59.252 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:02.270 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:03.516 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:22:05.278 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:08.302 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:11.314 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:14.332 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:17.350 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:20.361 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:23.388 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:26.411 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:29.428 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:32.445 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:33.523 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:22:35.466 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:38.483 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:41.497 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:44.506 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:47.524 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:50.544 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:53.557 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:56.573 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:22:59.596 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:02.617 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:03.543 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:23:05.637 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:08.654 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:11.664 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:14.687 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:17.699 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:20.721 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:23.743 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:26.753 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:29.761 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:32.781 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:33.552 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:23:35.802 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:38.823 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:41.842 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:44.860 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:47.873 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:50.889 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:53.905 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:56.924 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:23:59.947 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:02.961 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:03.561 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:24:05.979 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:08.991 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:12.013 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:15.032 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:18.057 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:21.071 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:24.092 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:27.101 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:30.111 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:33.123 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:33.572 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:24:36.204 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:39.215 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:42.232 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:45.248 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:48.262 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:51.281 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:54.290 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:24:57.309 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:00.317 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:03.328 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:03.593 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:25:06.339 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:09.355 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:12.364 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:15.379 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:18.401 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:21.413 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:24.428 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:27.448 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:30.465 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:33.481 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:33.614 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:25:36.502 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:39.517 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:42.532 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:45.554 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:48.562 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:51.575 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:54.582 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:25:57.592 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:00.604 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:03.620 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:03.629 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:26:06.644 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:09.654 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:12.674 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:15.691 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:18.708 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:21.719 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:24.727 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:27.746 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:30.767 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:33.639 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:26:33.784 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:36.798 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:39.808 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:42.817 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:45.833 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:48.854 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:51.867 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:54.885 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:26:57.893 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:00.910 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:03.660 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:27:03.926 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:06.938 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:09.954 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:12.973 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:15.986 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:18.997 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:22.011 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:25.029 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:28.046 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:31.063 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:33.681 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:27:34.072 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:37.088 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:40.105 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:43.121 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:46.129 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:49.148 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:52.167 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:55.181 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:27:58.192 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:01.201 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:03.688 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:28:04.221 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:07.237 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:10.249 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:13.257 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:16.367 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:19.381 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:22.394 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:25.415 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:28.432 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:31.451 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:33.704 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:28:34.470 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:37.479 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:40.499 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:43.519 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:46.539 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:49.547 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:52.563 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:55.580 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:28:58.597 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:01.616 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:03.718 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:29:04.638 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:07.645 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:10.666 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:13.683 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:16.690 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:19.698 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:22.714 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:25.730 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:28.743 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:31.754 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:33.732 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:29:34.764 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:37.782 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:40.797 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:43.812 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:46.838 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:49.865 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:52.872 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:55.881 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:29:58.902 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:01.911 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:03.742 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:30:04.927 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:07.941 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:10.962 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:13.978 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:16.992 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:20.007 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:23.023 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:26.031 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:29.049 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:32.071 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:33.758 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:30:35.087 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:38.103 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:41.122 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:44.139 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:47.162 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:50.174 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:53.195 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:56.220 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:30:59.233 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:02.247 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:03.767 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:31:05.260 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:08.275 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:11.296 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:14.311 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:17.335 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:20.354 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:23.370 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:26.382 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:29.393 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:32.406 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:33.782 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:31:35.423 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:38.444 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:41.454 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:44.468 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:47.494 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:50.566 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:53.586 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:56.595 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:31:59.620 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:02.628 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:03.793 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:32:05.636 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:08.645 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:11.652 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:14.667 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:17.676 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:20.697 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:23.704 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:26.715 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:29.724 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:32.734 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:33.799 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:32:35.755 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:38.763 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:41.776 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:44.794 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:47.803 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:50.811 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:53.834 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:56.854 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:32:59.879 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:02.890 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:03.805 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:33:05.901 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:08.914 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:11.924 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:14.932 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:17.947 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:20.970 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:23.989 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:27.009 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:30.023 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:33.034 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:33.815 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:33:36.043 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:39.053 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:42.074 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:45.093 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:48.119 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:51.143 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:54.163 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:33:57.181 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:00.205 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:03.223 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:03.837 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:34:06.241 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:09.265 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:12.294 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:15.313 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:18.337 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:21.354 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:24.368 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:27.375 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:30.393 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:33.415 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:33.853 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:34:36.442 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:39.463 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:42.474 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:45.495 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:48.506 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:51.517 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:54.533 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:34:57.557 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:00.577 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:03.597 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:03.861 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:35:06.617 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:09.624 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:12.635 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:15.643 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:18.666 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:21.679 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:24.693 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:27.711 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:30.728 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:33.746 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:33.881 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:35:36.761 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:39.775 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:42.783 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:45.803 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:48.813 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:51.823 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:54.832 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:35:57.844 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:00.865 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:03.881 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:03.893 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:36:06.891 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:09.904 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:12.916 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:15.937 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:18.957 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:21.977 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:24.985 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:28.002 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:31.011 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:33.906 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:36:34.031 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:37.043 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:40.063 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:43.074 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:46.091 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:49.104 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:52.119 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:55.140 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:36:58.160 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:01.171 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:03.918 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:37:04.179 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:07.200 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:10.225 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:13.248 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:16.267 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:19.288 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:22.308 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:25.323 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:28.334 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:31.349 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:33.929 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:37:34.373 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:37.399 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:40.412 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:43.424 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:46.438 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:49.446 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:52.464 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:55.482 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:37:58.495 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:01.508 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:03.943 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:38:04.521 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:07.542 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:10.555 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:13.565 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:16.581 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:19.597 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:22.618 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:25.631 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:28.649 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:31.667 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:33.956 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:38:34.678 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:37.691 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:40.702 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:43.722 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:46.735 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:49.757 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:52.770 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:55.791 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:38:58.804 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:01.815 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:03.974 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:39:04.835 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:07.854 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:10.870 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:13.888 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:16.902 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:19.924 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:22.934 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:25.945 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:28.966 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:31.976 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:33.987 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:39:34.998 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:38.021 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:41.044 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:44.065 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:47.080 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:50.102 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:53.116 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:56.154 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:39:59.163 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:02.184 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:03.996 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0
+2026-05-03 16:40:05.194 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:08.207 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:11.218 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:14.227 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:17.244 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:20.251 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:23.261 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:26.277 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:29.293 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:31.436 +08:00 [INF] MQ message received. BackoutCount=0, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"}
+2026-05-03 16:40:32.169 +08:00 [INF] Processing reconciliation message
+2026-05-03 16:40:33.144 +08:00 [INF] Message processing completed. Status=PROCESSED, LatencyMs=975
+2026-05-03 16:40:33.152 +08:00 [INF] MQ message committed. Status=PROCESSED
+2026-05-03 16:40:34.005 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:40:36.163 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:39.177 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:42.191 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:45.207 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:48.224 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:51.239 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:54.245 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:40:57.253 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:00.268 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:03.289 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:04.024 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:41:06.305 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:09.317 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:12.331 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:15.340 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:18.361 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:21.369 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:24.379 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:27.396 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:30.413 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:33.430 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:34.047 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:41:36.445 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:39.460 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:42.469 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:45.476 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:48.483 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:51.501 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:54.519 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:41:57.528 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:00.549 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:03.561 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:04.054 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:42:06.570 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:09.581 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:12.596 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:15.612 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:18.631 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:21.651 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:24.670 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:27.679 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:30.695 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:33.703 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:34.064 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:42:36.718 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:39.732 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:42.748 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:45.755 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:48.768 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:51.778 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:54.789 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:42:57.807 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:00.822 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:03.840 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:04.071 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:43:06.858 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:09.871 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:12.892 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:15.911 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:18.927 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:21.950 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:24.964 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:27.972 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:30.989 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:34.009 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:34.083 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:43:37.022 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:40.034 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:43.045 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:46.065 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:49.086 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:52.101 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:55.121 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:43:58.133 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:01.148 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:04.102 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:44:04.166 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:07.188 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:10.207 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:13.225 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:16.235 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:19.253 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:22.275 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:25.298 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:28.306 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:31.321 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:34.109 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:44:34.332 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:37.340 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:40.348 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:43.360 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:46.379 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:49.397 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:52.414 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:55.423 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:44:58.434 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:01.443 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:04.123 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:45:04.455 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:07.464 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:10.474 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:13.494 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:16.513 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:19.531 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:22.553 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:25.561 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:28.579 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:31.599 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:34.135 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:45:34.611 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:37.634 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:40.654 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:43.665 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:46.675 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:49.685 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:52.701 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:55.723 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:45:58.733 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:01.742 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:04.152 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:46:04.763 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:07.783 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:10.797 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:13.818 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:16.840 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:19.850 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:22.872 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:25.886 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:28.905 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:31.912 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:34.171 +08:00 [INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=975
+2026-05-03 16:46:34.918 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:37.935 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:40.944 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:43.964 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:46.977 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:49.987 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:53.005 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:56.018 +08:00 [INF] No MQ messages available. QueueDepth=0
+2026-05-03 16:46:58.074 +08:00 [INF] Application is shutting down...
+2026-05-03 16:46:58.081 +08:00 [INF] Graceful shutdown requested
+2026-05-03 16:46:59.038 +08:00 [INF] No MQ messages available. QueueDepth=0

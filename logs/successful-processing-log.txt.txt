@@ -1,0 +1,426 @@
+[14:27:31 INF] Reconciliation Worker started {"SourceContext": "Reconciliation.Worker.Worker"}
+[14:27:31 INF] Application started. Press Ctrl+C to shut down. {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[14:27:31 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:27:31 INF] Hosting environment: Development {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[14:27:31 INF] Content root path: E:\ReconciliationSolution\src\Reconciliation.Worker {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[14:27:31 INF] MQ Consumer starting... {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:32 INF] Connected to IBM MQ. QueueManager=QM1 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:32 INF] Queues opened. Input=DEV.QUEUE.1, Backout=DEV.QUEUE.BO, DLQ=DEV.DEAD.LETTER.QUEUE {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:35 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:38 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:41 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:44 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:47 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:50 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:53 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:56 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:27:59 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:28:02 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:05 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:08 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:11 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:14 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:17 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:20 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:23 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:26 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:29 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:32 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:28:32 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:35 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:37 INF] MQ message received. BackoutCount=0, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"} {"SourceContext": "Reconciliation.Messaging.MqConsumer", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBQgBA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:28:38 INF] Processing reconciliation message {"SourceContext": "Reconciliation.Infrastructure.Services.ReconciliationService", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBQgBA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:28:38 INF] Message processing completed. Status=PROCESSED, LatencyMs=437 {"SourceContext": "Reconciliation.Infrastructure.Services.ReconciliationService", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBQgBA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:28:38 INF] MQ message committed. Status=PROCESSED {"SourceContext": "Reconciliation.Messaging.MqConsumer", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBQgBA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:28:41 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:44 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:47 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:50 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:53 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:56 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:28:59 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:29:02 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:05 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:08 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:11 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:14 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:17 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:20 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:23 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:26 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:29 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:32 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:29:32 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:35 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:38 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:41 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:44 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:47 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:50 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:53 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:56 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:29:59 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:30:02 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:05 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:09 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:12 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:15 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:18 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:21 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:24 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:27 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:30 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:32 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:30:33 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:36 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:39 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:42 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:45 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:48 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:51 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:54 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:30:57 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:00 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:31:03 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:06 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:09 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:12 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:15 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:18 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:21 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:24 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:27 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:30 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:32 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:31:33 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:36 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:39 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:42 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:45 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:48 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:51 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:54 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:31:57 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:00 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:32:03 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:06 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:09 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:12 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:15 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:18 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:21 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:24 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:27 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:30 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:32 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:32:33 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:36 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:39 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:42 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:45 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:48 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:51 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:54 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:32:57 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:00 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:33:03 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:06 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:09 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:12 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:15 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:18 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:21 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:24 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:28 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:31 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:32 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:33:34 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:37 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:40 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:43 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:46 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:49 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:52 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:55 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:33:58 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:01 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:34:04 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:07 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:10 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:13 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:16 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:19 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:22 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:25 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:28 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:31 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:32 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:34:34 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:37 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:40 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:43 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:46 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:49 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:52 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:55 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:34:58 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:01 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:35:04 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:07 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:10 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:13 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:16 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:19 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:22 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:25 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:28 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:31 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:32 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:35:34 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:37 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:40 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:43 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:46 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:49 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:52 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:55 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:35:58 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:36:01 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:36:02 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=1, DuplicateCount=0, LastLatencyMs=437 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:36:04 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:36:07 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:36:10 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:36:13 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:36:13 INF] Application is shutting down... {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[14:36:13 INF] Graceful shutdown requested {"SourceContext": "Reconciliation.Worker.Worker"}
+[14:36:16 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+PS E:\ReconciliationSolution>
+PS E:\ReconciliationSolution>
+PS E:\ReconciliationSolution>
+PS E:\ReconciliationSolution> dotnet test
+Restore complete (1.2s)
+  Reconciliation.Core net10.0 succeeded (0.3s) → src\Reconciliation.Core\bin\Debug\net10.0\Reconciliation.Core.dll
+  Reconciliation.Persistence net10.0 succeeded (0.5s) → src\Reconciliation.Persistence\bin\Debug\net10.0\Reconciliation.Persistence.dll
+  Reconciliation.Infrastructure net10.0 succeeded (0.3s) → src\Reconciliation.Infrastructure\bin\Debug\net10.0\Reconciliation.Infrastructure.dll
+  Reconciliation.Tests net10.0 succeeded (0.3s) → tests\Reconciliation.Tests\bin\Debug\net10.0\Reconciliation.Tests.dll
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.6)
+[xUnit.net 00:00:00.12]   Discovering: Reconciliation.Tests
+[xUnit.net 00:00:00.18]   Discovered:  Reconciliation.Tests
+[xUnit.net 00:00:00.21]   Starting:    Reconciliation.Tests
+[xUnit.net 00:00:02.22]   Finished:    Reconciliation.Tests
+  Reconciliation.Tests test net10.0 succeeded (3.6s)
+
+Test summary: total: 5, failed: 0, succeeded: 5, skipped: 0, duration: 3.5s
+Build succeeded in 6.6s
+PS E:\ReconciliationSolution> dotnet run --project src/Reconciliation.Worker
+Using launch settings from src\Reconciliation.Worker\Properties\launchSettings.json...
+Building...
+[14:39:14 INF] Reconciliation Worker started {"SourceContext": "Reconciliation.Worker.Worker"}
+[14:39:14 INF] Application started. Press Ctrl+C to shut down. {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[14:39:14 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=0, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:39:14 INF] Hosting environment: Development {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[14:39:14 INF] Content root path: E:\ReconciliationSolution\src\Reconciliation.Worker {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[14:39:14 INF] MQ Consumer starting... {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:14 INF] Connected to IBM MQ. QueueManager=QM1 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:14 INF] Queues opened. Input=DEV.QUEUE.1, Backout=DEV.QUEUE.BO, DLQ=DEV.DEAD.LETTER.QUEUE {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:17 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:20 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:23 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:24 INF] MQ message received. BackoutCount=0, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"} {"SourceContext": "Reconciliation.Messaging.MqConsumer", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBRABA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:39:24 INF] Processing reconciliation message {"SourceContext": "Reconciliation.Infrastructure.Services.ReconciliationService", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBRABA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:39:39 ERR] Transaction failed. MessageId=QU1RIFFNMSAgICAgICAgILa/9mkBRABA {"SourceContext": "Reconciliation.Infrastructure.Services.ReconciliationService", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlConnectionInternal connHandler, TimeoutTimer timeout, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, DbConnectionPoolGroupProviderInfo providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback, SspiContextProvider sspiContextProvider)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreatePooledConnection(DbConnection owningConnection, IDbConnectionPool pool, DbConnectionPoolKey poolKey, DbConnectionOptions options, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 31
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 77
+   at Polly.Retry.AsyncRetryEngine.ImplementationAsync[TResult](Func`3 action, Context context, ExceptionPredicates shouldRetryExceptionPredicates, ResultPredicates`1 shouldRetryResultPredicates, Func`5 onRetryAsync, CancellationToken cancellationToken, Int32 permittedRetryCount, IEnumerable`1 sleepDurationsEnumerable, Func`4 sleepDurationProvider, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.<>c__DisplayClass8_0`1.<<ImplementationAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Polly.CircuitBreaker.AsyncCircuitBreakerEngine.ImplementationAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, ExceptionPredicates shouldHandleExceptionPredicates, ResultPredicates`1 shouldHandleResultPredicates, ICircuitController`1 breakerController, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 47
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+[14:39:39 ERR] Unexpected processing failure. MQ unit of work will be backed out. {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 86
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 114
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 82
+   at Reconciliation.Messaging.MqConsumer.StartAsync(CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Messaging\MqConsumer.cs:line 155
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+[14:39:39 INF] MQ message received. BackoutCount=1, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"} {"SourceContext": "Reconciliation.Messaging.MqConsumer", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBRABA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:39:39 INF] Processing reconciliation message {"SourceContext": "Reconciliation.Infrastructure.Services.ReconciliationService", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBRABA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:39:39 ERR] Transaction failed. MessageId=QU1RIFFNMSAgICAgICAgILa/9mkBRABA {"SourceContext": "Reconciliation.Infrastructure.Services.ReconciliationService", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 31
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 77
+   at Polly.Retry.AsyncRetryEngine.ImplementationAsync[TResult](Func`3 action, Context context, ExceptionPredicates shouldRetryExceptionPredicates, ResultPredicates`1 shouldRetryResultPredicates, Func`5 onRetryAsync, CancellationToken cancellationToken, Int32 permittedRetryCount, IEnumerable`1 sleepDurationsEnumerable, Func`4 sleepDurationProvider, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.<>c__DisplayClass8_0`1.<<ImplementationAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Polly.CircuitBreaker.AsyncCircuitBreakerEngine.ImplementationAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, ExceptionPredicates shouldHandleExceptionPredicates, ResultPredicates`1 shouldHandleResultPredicates, ICircuitController`1 breakerController, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 47
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+[14:39:39 ERR] Unexpected processing failure. MQ unit of work will be backed out. {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 86
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 114
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 82
+   at Reconciliation.Messaging.MqConsumer.StartAsync(CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Messaging\MqConsumer.cs:line 155
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+[14:39:39 INF] MQ message received. BackoutCount=2, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"} {"SourceContext": "Reconciliation.Messaging.MqConsumer", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBRABA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:39:39 INF] Processing reconciliation message {"SourceContext": "Reconciliation.Infrastructure.Services.ReconciliationService", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBRABA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:39:39 ERR] Transaction failed. MessageId=QU1RIFFNMSAgICAgICAgILa/9mkBRABA {"SourceContext": "Reconciliation.Infrastructure.Services.ReconciliationService", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 31
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.SaveProcessedMessageAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 77
+   at Polly.Retry.AsyncRetryEngine.ImplementationAsync[TResult](Func`3 action, Context context, ExceptionPredicates shouldRetryExceptionPredicates, ResultPredicates`1 shouldRetryResultPredicates, Func`5 onRetryAsync, CancellationToken cancellationToken, Int32 permittedRetryCount, IEnumerable`1 sleepDurationsEnumerable, Func`4 sleepDurationProvider, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.<>c__DisplayClass8_0`1.<<ImplementationAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Polly.CircuitBreaker.AsyncCircuitBreakerEngine.ImplementationAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, ExceptionPredicates shouldHandleExceptionPredicates, ResultPredicates`1 shouldHandleResultPredicates, ICircuitController`1 breakerController, CancellationToken cancellationToken)
+   at Polly.CircuitBreaker.AsyncCircuitBreakerPolicy.ImplementationAsync[TResult](Func`3 action, Context context, CancellationToken cancellationToken, Boolean continueOnCapturedContext)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Polly.AsyncPolicy.ExecuteInternalAsync[TResult](Func`3 action, Context context, Boolean continueOnCapturedContext, CancellationToken cancellationToken)
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 47
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+[14:39:39 ERR] Unexpected processing failure. MQ unit of work will be backed out. {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)
+ ---> System.ComponentModel.Win32Exception (258): The wait operation timed out.
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, SqlConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.InternalOpenAsync(SqlConnectionOverrides overrides, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 86
+   at Reconciliation.Persistence.Repositories.ReconciliationRepository.MarkFailedAsync(ReconciliationMessage message, String errorMessage, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Persistence\Repositories\ReconciliationRepository.cs:line 114
+   at Reconciliation.Infrastructure.Services.ReconciliationService.ProcessAsync(ReconciliationMessage message, CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Infrastructure\Services\ReconciliationService.cs:line 82
+   at Reconciliation.Messaging.MqConsumer.StartAsync(CancellationToken cancellationToken) in E:\ReconciliationSolution\src\Reconciliation.Messaging\MqConsumer.cs:line 155
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:258,State:0,Class:20
+[14:39:39 INF] MQ message received. BackoutCount=3, Payload={"account":"123456","statementRef":"MT940-001","amount":250.75,"currency":"SGD"} {"SourceContext": "Reconciliation.Messaging.MqConsumer", "MessageId": "QU1RIFFNMSAgICAgICAgILa/9mkBRABA", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:39:39 WRN] Poison message moved to backout queue. MessageId=QU1RIFFNMSAgICAgICAgILa/9mkBRABA {"SourceContext": "Reconciliation.Messaging.MqConsumer", "CorrelationId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}
+[14:39:42 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:44 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:39:46 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:49 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:52 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:55 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:39:58 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:01 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:04 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:07 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:10 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:13 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:14 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:40:16 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:19 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:22 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:25 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:28 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:31 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:34 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:37 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:40 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:43 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:44 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:40:46 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:49 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:52 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:55 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:40:58 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:01 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:04 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:07 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:10 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:13 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:14 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:41:16 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:19 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:22 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:25 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:28 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:31 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:34 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:37 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:40 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:43 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:44 INF] METRICS RetryCount=0, DeadlockCount=0, FailedTransactionCount=3, ProcessedCount=0, DuplicateCount=0, LastLatencyMs=0 {"SourceContext": "Reconciliation.Worker.MetricsReporter"}
+[14:41:46 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
+[14:41:49 INF] No MQ messages available. QueueDepth=0 {"SourceContext": "Reconciliation.Messaging.MqConsumer"}
